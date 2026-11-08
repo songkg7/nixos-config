@@ -27,6 +27,7 @@ in
 
           # Cloud and DevOps
           gh
+          gcx
 
           # Utility
           fx
