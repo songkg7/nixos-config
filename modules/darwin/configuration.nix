@@ -38,7 +38,7 @@ in
       tag = version;
       hash = "sha256-8mCor0DDjNhi+0e+FllfqiMABujBl+/RxYW+wgMpcto=";
     };
-    enableRosetta = pkgs.stdenv.isAarch64;
+    enableRosetta = false;
     taps = {
       "homebrew/homebrew-core" = inputs.homebrew-core;
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
