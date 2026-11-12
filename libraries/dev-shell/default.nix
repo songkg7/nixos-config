@@ -18,7 +18,10 @@ pkgs.mkShell {
     nix-du
 
     # secrets management
-    inputs.agenix.packages.${system}.default
+    # upstream nix-instantiate warns on Determinate-only settings (eval-cores, lazy-trees) in /etc/nix/nix.conf
+    (inputs.agenix.packages.${system}.default.override {
+      nix = inputs.determinate.inputs.nix.packages.${system}.default;
+    })
 
     git-lfs
 
