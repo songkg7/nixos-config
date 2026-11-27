@@ -30,6 +30,7 @@
   home.stateVersion = profileConfig.home.stateVersion;
 
   home.packages = with pkgs; [
+    inputs.herdr.packages.${stdenv.hostPlatform.system}.default
     duckdb
     mongosh
     ngrok
