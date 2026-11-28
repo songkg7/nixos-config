@@ -27,6 +27,7 @@ in
   xdg.configFile."herdr/config.toml".source = (pkgs.formats.toml { }).generate "herdr-config.toml" {
     onboarding = false;
     ui.toast.delivery = "system";
+    keys.prefix = "ctrl+a";
     # vim-herdr-navigation: Ctrl+h/j/k/l crosses nvim splits and herdr panes.
     keys.command =
       lib.mapAttrsToList
