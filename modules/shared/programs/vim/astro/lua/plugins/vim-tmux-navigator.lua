@@ -8,10 +8,6 @@ return {
     "TmuxNavigateUp",
     "TmuxNavigateRight",
   },
-  keys = {
-    { "<C-h>", "<cmd>TmuxNavigateLeft<cr>", desc = "Navigate Left" },
-    { "<C-j>", "<cmd>TmuxNavigateDown<cr>", desc = "Navigate Down" },
-    { "<C-k>", "<cmd>TmuxNavigateUp<cr>", desc = "Navigate Up" },
-    { "<C-l>", "<cmd>TmuxNavigateRight<cr>", desc = "Navigate Right" },
-  },
+  -- <C-h/j/k/l> mappings live in after/plugin/herdr_nav.lua, which falls back to
+  -- TmuxNavigate* outside herdr. Keep the commands, drop the duplicate mappings.
 }
