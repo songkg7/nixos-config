@@ -76,6 +76,11 @@
 
       (lib.mkOrder 690 ''
         source <(herdr completion zsh)
+        # The hermes launcher is a python wrapper, so herdr's process-name detection
+        # misses it; HERDR_AGENT tells herdr which agent manifest to read. Scoped to
+        # this call, so codex/claude started elsewhere are untouched.
+        hermes() { HERDR_AGENT=hermes command hermes "$@"; }
+
         if (( $+commands[hermes] )); then
           _hermes_lazy() {
             local completion
