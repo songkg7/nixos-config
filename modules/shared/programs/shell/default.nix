@@ -75,6 +75,8 @@
       '')
 
       (lib.mkOrder 690 ''
+        source <(herdr completion zsh)
+
         # Load fzf-tab after compinit, but before plugins that wrap ZLE widgets.
         source ${pkgs.zsh-fzf-tab}/share/fzf-tab/fzf-tab.plugin.zsh
       '')
