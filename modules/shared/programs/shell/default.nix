@@ -76,6 +76,15 @@
 
       (lib.mkOrder 690 ''
         source <(herdr completion zsh)
+        if (( $+commands[hermes] )); then
+          _hermes_lazy() {
+            local completion
+            completion="$(command hermes completion zsh)" || return
+            eval "$completion" || return
+            _hermes "$@"
+          }
+          compdef _hermes_lazy hermes
+        fi
 
         # Load fzf-tab after compinit, but before plugins that wrap ZLE widgets.
         source ${pkgs.zsh-fzf-tab}/share/fzf-tab/fzf-tab.plugin.zsh

@@ -23,6 +23,7 @@
     ../../modules/shared/programs/gpg
     ../../modules/shared/programs/tmux
     ../../modules/shared/programs/zellij
+    ../../modules/shared/programs/herdr
   ];
 
   home.username = profileConfig.user.username;
