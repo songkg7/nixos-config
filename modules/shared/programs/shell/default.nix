@@ -71,7 +71,7 @@
         # Warp terminal integration
         printf '\eP$f{"hook": "SourcedRcFileForWarp", "value": { "shell": "zsh" }}\x9c'
 
-        figlet -f mike "Hello $(echo ${profileConfig.user.username})" | lolcat
+        figlet -f mike "Hello Haril" | lolcat
       '')
 
       (lib.mkOrder 690 ''
